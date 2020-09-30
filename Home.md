@@ -1,5 +1,5 @@
 ### Creating a new HL7 message object.
-`var oHL7 = new HL7.Message("Full Path to HL7 File);`
+`var oHL7 = new HL7.Message("Full Path to HL7 File");`
 
 ### Getting a segment value. 
 `string accountNumber = oHL7.GetSegmentValue("PID 18");`
